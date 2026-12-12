@@ -6,11 +6,11 @@
 This repository contains system analysis artifacts for an asynchronous integration between an External ERP/OMS and a Core WMS. The solution replaces legacy batch file exchanges with real-time event streaming via **Apache Kafka**, ensuring message idempotency, strict data validation, and fault-tolerant error handling.
 
 ## 📂 Repository Artifacts
-1. **System Sequence Diagram (UML):** `order-import-sequence.png` — End-to-end message consumption, schema validation, idempotency check, and transactional DB persistence.
-2. **Database Entity-Relationship Diagram (ERD):** `order-db-erd.png` — Relational schema (`IMPORT_AUDIT`, `ORDERS`, `ORDER_ITEMS`) with PK, FK, and composite unique constraints.
+1. **System Sequence Diagram (UML):** `UML-Sequence-Diagram.png` — End-to-end message consumption, schema validation, idempotency check, and transactional DB persistence.
+2. **Database Entity-Relationship Diagram (ERD):** `ER-Diagram.png` — Relational schema (`IMPORT_AUDIT`, `ORDERS`, `ORDER_ITEMS`) with PK, FK, and composite unique constraints.
 
 ## 🔄 System Sequence Diagram
-![Order Import Sequence Diagram](./order-import-sequence.png)
+![Order Import Sequence Diagram](./UML-Sequence-Diagram.png)
 
 ### Processing Flow:
 1. **Consume:** `Order Import Service` reads events from the `wms.orders.inbound.v1` Kafka topic.
@@ -20,7 +20,7 @@ This repository contains system analysis artifacts for an asynchronous integrati
 5. **Transactional Persistence:** Inserts records into `IMPORT_AUDIT`, `ORDERS`, and `ORDER_ITEMS` within a single atomic database transaction before committing the Kafka offset.
 
 ## 🗄 Database Schema (ERD)
-![Database ERD](./order-db-erd.png)
+![Database ERD](./ER-Diagram.png)
 
 ## 📨 Kafka Contract Specification
 * **Topic Name:** `wms.orders.inbound.v1`
