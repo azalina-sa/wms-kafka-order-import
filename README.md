@@ -1,4 +1,4 @@
-# Asynchronous Order Import via Apache Kafka (ERP to WMS)
+# Asynchronous Order Import via Apache Kafka (ERP -> WMS)
 
 **Domain:** Retail & Logistics, Warehouse Management System (WMS), Event-Driven Architecture
 
