@@ -6,8 +6,8 @@
 This repository contains system analysis artifacts for an asynchronous integration between an External ERP/OMS and a Core WMS. The solution replaces legacy batch file exchanges with real-time event streaming via **Apache Kafka**, ensuring message idempotency, strict data validation, and fault-tolerant error handling.
 
 ## 📂 Repository Artifacts
-1. **System Sequence Diagram (UML):** `UML-Sequence-Diagram.png` — End-to-end message consumption, schema validation, idempotency check, and transactional DB persistence.
-2. **Database Entity-Relationship Diagram (ERD):** `ER-Diagram.drawio.png` — Relational schema (`IMPORT_AUDIT`, `ORDERS`, `ORDER_ITEMS`) with PK, FK, and composite unique constraints.
+1. **System Sequence Diagram (UML):** [`UML-Sequence-Diagram.png`](./UML-Sequence-Diagram.png) — End-to-end message consumption, schema validation, idempotency check, and transactional DB persistence.
+2. **Database Entity-Relationship Diagram (ERD):** [`ER-Diagram.drawio.png`] — Relational schema (`IMPORT_AUDIT`, `ORDERS`, `ORDER_ITEMS`) with PK, FK, and composite unique constraints.
 3. **Kafka Message Example:** [`sample-order-event.json`](./sample-order-event.json) — JSON payload published to the `wms.orders.inbound.v1` topic.
 
 ## 🔄 System Sequence Diagram
