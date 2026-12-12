@@ -1,0 +1,21 @@
+{
+  "event_id": "550e8400-e29b-41d4-a716-446655440000",
+  "event_timestamp": "2026-12-15T10:30:00Z",
+  "order": {
+    "external_order_id": "ORD-987654",
+    "warehouse_id": "WAW-01",
+    "priority": "EXPRESS",
+    "items": [
+      {
+        "sku": "ITEM-1002",
+        "quantity": 5,
+        "uom": "PCS"
+      },
+      {
+        "sku": "ITEM-2045",
+        "quantity": 2,
+        "uom": "BOX"
+      }
+    ]
+  }
+}
