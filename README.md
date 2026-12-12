@@ -9,6 +9,7 @@ This repository contains system analysis artifacts for an asynchronous integrati
 1. **System Sequence Diagram (UML):** [`UML-Sequence-Diagram.png`](./UML-Sequence-Diagram.png) — End-to-end message consumption, schema validation, idempotency check, and transactional DB persistence.
 2. **Database Entity-Relationship Diagram (ERD):** [`ER-Diagram.png`](./ER-Diagram.png) — Relational schema (`IMPORT_AUDIT`, `ORDERS`, `ORDER_ITEMS`) with PK, FK, and composite unique constraints.
 3. **Kafka Message Example:** [`sample-order-event.json`](./sample-order-event.json) — JSON payload published to the `wms.orders.inbound.v1` topic.
+4. **Functional Specification (PRD):** [`PRD-kafka-order-import.md`](./PRD-kafka-order-import.md) — User Story, Acceptance Criteria, Field Mapping table, Edge Cases, and NFRs.
 
 ## 🔄 System Sequence Diagram
 ![Order Import Sequence Diagram](./UML-Sequence-Diagram.png)
