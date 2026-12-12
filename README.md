@@ -29,6 +29,7 @@ This repository contains system analysis artifacts for an asynchronous integrati
 * **Delivery Guarantee:** At-least-once (handled via consumer-side idempotency)
 
 ### Sample Payload
+Full JSON payload example is available in [`sample-order-event.json`](./sample-order-event.json)
 ```json
 {
   "event_id": "550e8400-e29b-41d4-a716-446655440000",
