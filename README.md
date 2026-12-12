@@ -7,7 +7,7 @@ This repository contains system analysis artifacts for an asynchronous integrati
 
 ## 📂 Repository Artifacts
 1. **System Sequence Diagram (UML):** `UML-Sequence-Diagram.png` — End-to-end message consumption, schema validation, idempotency check, and transactional DB persistence.
-2. **Database Entity-Relationship Diagram (ERD):** `ER-Diagram.png` — Relational schema (`IMPORT_AUDIT`, `ORDERS`, `ORDER_ITEMS`) with PK, FK, and composite unique constraints.
+2. **Database Entity-Relationship Diagram (ERD):** `ER-Diagram.drawio.png` — Relational schema (`IMPORT_AUDIT`, `ORDERS`, `ORDER_ITEMS`) with PK, FK, and composite unique constraints.
 
 ## 🔄 System Sequence Diagram
 ![Order Import Sequence Diagram](./UML-Sequence-Diagram.png)
@@ -20,7 +20,7 @@ This repository contains system analysis artifacts for an asynchronous integrati
 5. **Transactional Persistence:** Inserts records into `IMPORT_AUDIT`, `ORDERS`, and `ORDER_ITEMS` within a single atomic database transaction before committing the Kafka offset.
 
 ## 🗄 Database Schema (ERD)
-![Database ERD](./ER-Diagram.png)
+![Database ERD](./ER-Diagram.drawio.png)
 
 ## 📨 Kafka Contract Specification
 * **Topic Name:** `wms.orders.inbound.v1`
